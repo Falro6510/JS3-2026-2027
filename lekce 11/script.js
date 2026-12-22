@@ -26,7 +26,7 @@ let tmp = 0
 let teploty = [15,20,25,30,30,-999,25,17,36,999,12]
 teploty.forEach((val,ind) => {
   if (val > 24) {
-    console.log(`Den ${ind}: ${val} *C`)
+   console.log(`Den ${ind +1}: ${val} *C`)
     tmp += 1
   }
 })
